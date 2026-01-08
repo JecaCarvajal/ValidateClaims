@@ -1,0 +1,7 @@
+@ValidateClaims_HostAddress = http://localhost:5000
+
+POST {{ValidateClaims_HostAddress}}/claims/validate
+Accept: application/json
+
+[{"Id":1,"Provider":"Clinic A","Amount":0,"DiagnosisCode":"A014","Status":"Approved"}]
+###

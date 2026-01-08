@@ -1,0 +1,27 @@
+# [User Settings]
+*.user
+*.userosscache
+*.sln.docstates
+
+# [Build Outputs]
+bin/
+obj/
+[Ee]xecution/
+[Tt]est[Rr]esults/
+
+# [Azure & IDE]
+.azure/
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+
+# [Packages]
+*.nuget.exe
+nupkg/
+packages/
+
+# [OS & Temp]
+.DS_Store
+thumbs.db
